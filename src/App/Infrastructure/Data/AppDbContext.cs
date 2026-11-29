@@ -27,8 +27,6 @@ public class AppDbContext : DbContext, IDbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
-        //todo а точно это тут должно быть?
-
         // Настройка сущности File
         modelBuilder.Entity<File>(entity =>
         {

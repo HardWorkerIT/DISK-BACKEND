@@ -1,9 +1,6 @@
-version: '3.8'
-
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: diskapi-postgres-dev
     environment:
       POSTGRES_DB: diskapi
       POSTGRES_USER: postgres

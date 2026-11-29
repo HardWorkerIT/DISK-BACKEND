@@ -17,7 +17,6 @@
 **/.env.local
 **/bin
 **/obj
-**/Migrations
 **/.idea
 **/*.swp
 **/*.swo

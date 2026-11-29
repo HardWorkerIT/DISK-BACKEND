@@ -25,7 +25,6 @@ RUN dotnet publish App.csproj -c Release -o /app/publish /p:UseAppHost=false
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS final
 WORKDIR /app
 EXPOSE 8080
-EXPOSE 8081
 
 # Copy published app
 COPY --from=publish /app/publish .
